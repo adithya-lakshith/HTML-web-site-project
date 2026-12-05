@@ -1,0 +1,99 @@
+<html> 
+    <head>
+        <title>Find Boarding</title>
+        <style>
+        
+            #content {
+                text-align: left;
+                margin-top: 100px;
+                background-color: #686565;
+            }
+            #topic {
+                text-align: center;
+                margin-top: 50px;
+                background: linear-gradient(to right, #bcd9ff, #f895eb);
+            }
+            #form {
+                text-align: left;
+                margin: 50px;
+                background-color: #70b4f5;
+                width: 300px;
+                height: 450px;
+            }
+
+            body {
+            background: linear-gradient(to right, #bcd9ff, #f895eb);
+            font-family: Arial, sans-serif;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            }
+
+            #bottom {
+            justify-content: flex-end;
+            background: lightblue;
+            }
+        </style>
+
+    </head>
+    
+    <body>
+
+
+        <div id ="topic">
+            <h1 style="text-align: center;">Find Your Boarding Place</h1>
+            <p style="text-align: center;">Find your boarding place with ease and comfort. We provide a platform to connect students with available boarding options.</p>
+        </div>
+
+
+        <button id = "filterbutton" name = "Filters" onclick = filterButton()>Filters</button>
+
+
+        <div id ="form">
+            <form style="margin: 50px" id = "form1">
+                <h3>Filters</h3>
+                <h4 style="color: rgb(12, 116, 52);">Reset</h4>
+                Search Location or Name:
+                <input type="text" placeholder="e.g:Colombo"><br><br>
+                Gender Preference:<br>
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female<br><br>
+                Maximum Price: <br>
+                <input type="Range" min="0" max="100000" step="1000"><br><br>
+                Max Distance to University: <br>
+                <input type="radio" name="distance" value="Any"> Any<br>
+                <input type="radio" name="distance" value="500m"> 500m<br><br>
+                <input type="radio" name="distance" value="1km"> 1km<br><br>
+                <input type="radio" name="distance" value="2km"> 2km<br><br>
+                <input type="submit" value="Search">
+            </form>
+        </div>
+
+        <div id = "itembox">
+            
+        </div>
+
+
+        <div id ="bottom">
+            <h3 style="text-align: center;">© 2024 Uni Stay. All rights reserved.</h3>
+        </div>
+
+
+        <script>
+
+            //--------- Prompt for Filter--------------
+
+            /*function filterButton() {
+                prompt("document.getElementById("form1").value")
+            }
+
+            //---------- Object as Boardings--------------
+
+            var boarding={
+                genderPreference: ""
+                price:filterButt
+            }*/
+        </script>
+    </body>
+    
+</html>
