@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniStay.Ruh | Student Portal</title>
+
+    <link rel="stylesheet" href="student.css">
+
+
+    <style>
+        :root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --bg-color: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #333333;
+  --text-muted: #666666;
+  --border-color: #dddddd;
+  --yellow: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container1 {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  padding: 15px 0;
+}
+
+header .container1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand a {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+.nav-brand span {
+  color: var(--yellow);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+    </style>
+
+
+</head>
+
+<body>
+
+    <header>
+    <div class="container1">
+      <div class="nav-brand">
+        <a href="index.html">UniStay<span>.Ruh</span></a>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="find-boarding.html">Find Boarding</a>
+        <a href="student.html" class="active">Student Portal</a>
+        <a href="owner_revised.html">Owner Dashboard</a>
+        <a href="contact.html" >Contact</a>
+      </nav>
+    </div>
+  </header>
+
+      <main>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+        <div class="container hero-layout">
+
+            <div class="hero-content">
+                <h3>Welcome to our <span>Student Dashboard</span></h3>
+
+                <p>
+                    Manage your boarding reservations, payment history,
+                    saved accommodation places and maintenance requests
+                    in one convenient place.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+        <!-- Boarding Details -->
+
+        <section class="details-section">
+
+            <div class="container">
+
+                <div class="heading">
+                    <h2>Your Boarding Details</h2>
+                    <p>Quick overview of your current accommodation information.</p>
+                </div>
+
+                <div class="details-grid">
+
+                    <article class="detail-card">
+                        <div class="detail-icon">⌂</div>
+                        <h4>Active Boarding</h4>
+                        <h3 id="activePlace">Sarasavi Uyana Annex</h3>
+                        <p>Current accommodation</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">Rs.</div>
+                        <h4>Monthly Payment</h4>
+                        <h3>Rs. 7,000</h3>
+                        <p>Monthly boarding rent</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">✓</div>
+                        <h4>Student Verification</h4>
+                        <h3 class="green-text">Verified</h3>
+                        <p>Account verification status</p>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Student Management -->
+
+        <section class="manage-section">
+
+            <div class="container">
+
+                <div class="heading">
+                    <h2>Your Student Services</h2>
+                    <p>Access your accommodation services and manage your details easily.</p>
+                </div>
+
+
+                <!-- Tabs -->
+
+                <div class="tabs">
+
+                    <button class="tab active" data-tab="booking" onclick="booking()">
+                        My Bookings
+                    </button>
+
+                    <button class="tab" data-tab="pay" onclick="pay()">
+                        Payment History
+                    </button>
+
+                    <button class="tab" data-tab="maintenance" onclick="maintence()">
+                        Maintenance Requests
+                    </button>
+
+                </div>
+
+
+                <!-- Booking Content -->
+
+                <div class="tab-content" id="booking">
+                    <h2>Your Boarding Reservations</h2>
+                    <p class="description">
+                        View the details and current status of your boarding reservations.
+                    </p>
+                    <div class="table-box">
+                        <table>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Boarding Place</th>
+                                <th>Month</th>
+                                <th>Rent Price</th>
+                                <th>Status</th>
+                            </tr>
+                            <tr>
+                                <td>USR-2026-841</td>
+                                <td>Sarasavi Uyana Student Annex</td>
+                                <td>2026-10-01</td>
+                                <td>Rs. 7,000/mo</td>
+                                <td><span class="status approved">Approved</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Payment Content -->
+                <div class="tab-content" id="pay">
+                    <h2>Rent & Deposit Receipts</h2>
+                    <p class="description">
+                        Check your previous rent payments and deposit receipts.
+                    </p>
+                    <div class="table-box">
+                        <table>
+                            <tr>
+                                <th>Receipt</th>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+
+                            <tr>
+                                <td>REC-9021</td>
+                                <td>2026-11-01</td>
+                                <td>November Monthly Rent</td>
+                                <td>Rs. 7,000</td>
+                                <td><span class="status paid">Paid</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>REC-8812</td>
+                                <td>2026-10-01</td>
+                                <td>October Rent + Deposit</td>
+                                <td>Rs. 7,000</td>
+                                <td><span class="status paid">Paid</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+
+                <!-- Maintenance Content -->
+
+                <div class="tab-content" id="maintenance">
+                    <span class="kicker">STUDENT SUPPORT</span>
+                    <h2>Submit Maintenance Request</h2>
+                    <p class="description">
+                        Report any accommodation problems to the boarding owner.
+                    </p>
+
+                    <form id="maintenanceForm">
+                        <label for="issue_type">Issue Type</label>
+                        <select id="issue_type" required>
+                            <option value="">Select an issue</option>
+                            <option>Plumbing / Water</option>
+                            <option>Wi-Fi Connectivity</option>
+                            <option>Electrical</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label for="issueDetails">Details</label>
+                        <textarea id="issueDetails" placeholder="Describe the issue..." required></textarea>
+                        <button type="submit" class="submit-btn">
+                            Submit Request →
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <h2>UniStay.Ruh</h2>
+                <p>
+                    Helping University of Ruhuna students find safe,
+                    affordable and verified boarding places.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="#">Home</a>
+                <a href="#">Find Boarding</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div>
+                <h3>Portals</h3>
+                <a href="#">Student Portal</a>
+                <a href="#">Owner Dashboard</a>
+                <a href="#">Sign in / Register</a>
+            </div>
+
+            <div>
+                <h3>Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Help Centre</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UniStay.Ruh | Student Accommodation Portal</p>
+        </div>
+
+    </footer>
+
+    <script>
+
+        function showTab(activeId) {
+            const tabIds = ["booking", "pay", "maintenance", "fav"];
+            tabIds.forEach((id) => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.style.display =
+                        id === activeId ? "block" : "none";
+                }
+            });
+
+            document.querySelectorAll(".tab").forEach((button) => {
+                button.classList.toggle(
+                    "active",
+                    button.dataset.tab === activeId
+                );
+            });
+        }
+
+        function booking() {
+            showTab("booking");
+        }
+
+        function fav() {
+            showTab("fav");
+        }
+
+        function pay() {
+            showTab("pay");
+        }
+
+        function maintence() {
+            showTab("maintenance");
+        }
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            booking();
+            document.getElementById("maintenanceForm").addEventListener("submit", function (event) {
+                event.preventDefault();
+                document.getElementById("formMessage").textContent =
+                    "Your maintenance request has been submitted successfully!";
+                this.reset();
+            });
+        });
+    </script>
+
+</body>
+</html>

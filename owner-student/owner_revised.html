@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniStay.Ruh | Owner Dashboard</title>
+
+    <link rel="stylesheet" href="owner_revised.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+       :root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --bg-color: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #333333;
+  --text-muted: #666666;
+  --border-color: #dddddd;
+  --yellow: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container1 {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  padding: 15px 0;
+}
+
+header .container1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand a {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+.nav-brand span {
+  color: var(--yellow);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="container1">
+      <div class="nav-brand">
+        <a href="index.html">UniStay<span>.Ruh</span></a>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="find-boarding.html">Find Boarding</a>
+        <a href="student.html">Student Portal</a>
+        <a href="owner_revised.html" class="active">Owner Dashboard</a>
+        <a href="contact.html" >Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <h1>Welcome to Your <span>Owner Dashboard</span></h1>
+                <p>
+                    Manage your boarding properties, student booking requests
+                    and monthly income in one convenient place.
+                </p>
+                <a href="#add-property" class="submit-btn">
+                    + Add New Boarding
+                </a>
+            </div>
+        </div>
+        <div class="shape"></div>
+    </section>
+
+    <main>
+
+        <section class="details-section space">
+            <div class="container">
+                <div class="heading">
+                    <span class="kicker">YOUR BUSINESS OVERVIEW</span>
+                    <h2>Dashboard Overview</h2>
+                    <p>
+                        A quick overview of your boarding property activities.
+                    </p>
+                </div>
+
+                <div class="details-grid">
+                    <article class="detail-card">
+                        <div class="detail-icon">⌂</div>
+                        <h4>Listed Properties</h4>
+                        <h3>4</h3>
+                        <p>Total boarding places</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">✓</div>
+                        <h4>Occupancy Rate</h4>
+                        <h3>92%</h3>
+                        <p>Currently occupied rooms</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">Rs.</div>
+                        <h4>Monthly Revenue</h4>
+                        <h3>Rs. 126,000</h3>
+                        <p>Estimated monthly income</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">!</div>
+                        <h4>Pending Requests</h4>
+                        <h3 id="pendingCount">2</h3>
+                        <p>Waiting for your approval</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="manage-section space">
+            <div class="container">
+                <div class="heading">
+                    <h2>Recent Booking Requests</h2>
+                    <p>
+                        Review student accommodation applications and
+                        manage their booking status.
+                    </p>
+                </div>
+
+                <div class="tab-content">
+                    <h2>Student Booking Requests</h2>
+                    <p class="description">
+                        Check student information and respond to booking requests.
+                    </p>
+                    <div class="table-box">
+                        <table>
+                            <tr>
+                                <th>Student</th>
+                                <th>Property</th>
+                                <th>Move-In</th>
+                                <th>Duration</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                            <tr>
+
+                                <td>Nethmi Silva</td>
+                                <td>Sarasavi Uyana Annex</td>
+                                <td>2026-12-10</td>
+                                <td>6 Months</td>
+                                <td>
+                                    <span class="status pending">Pending</span>
+                                </td>
+                                <td>
+                                    <button class="approve-btn" onclick="approve(this)">
+                                        Approve
+                                    </button>
+                                    <button class="decline-btn" onclick="decline(this)">
+                                        Decline
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Dinuka Fernando</td>
+                                <td>Eliyakanda Annex</td>
+                                <td>2026-12-15</td>
+                                <td>12 Months</td>
+                                <td>
+                                    <span class="status pending">Pending</span>
+                                </td>
+                                <td>
+                                    <button class="approve-btn" onclick="approve(this)">
+                                        Approve
+                                    </button>
+                                    <button class="decline-btn" onclick="decline(this)">
+                                        Decline
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Tharushi Perera</td>
+                                <td>Meddawatta Annex</td>
+                                <td>2026-11-01</td>
+                                <td>6 Months</td>
+                                <td>
+                                    <span class="status approved">Approved</span>
+                                </td>
+
+                                <td>—</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="properties-section space">
+            <div class="container">
+                <div class="heading">
+                    <span class="kicker">PROPERTY MANAGEMENT</span>
+                    <h2>Your Listed Boarding Places</h2>
+                    <p>
+                        View and manage the accommodation places
+                        currently listed on UniStay.Ruh.
+                    </p>
+                </div>
+
+                <div class="properties-grid">
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="1.jpg"
+                                alt="Sarasavi Uyana Student Annex">
+                            <span class="property-status">Active</span>
+                        </div>
+                        <div class="property-content">
+                            <span class="kicker">STUDENT ANNEX</span>
+                            <h3>Sarasavi Uyana Student Annex</h3>
+                            <p>350m to Ruhuna University</p>
+                            <div class="property-info">
+                                <div>
+                                    <span>Monthly Rent</span>
+                                    <h4>Rs. 7,000</h4>
+                                </div>
+                                <div>
+                                    <span>Available Beds</span>
+                                    <h4>3 Beds</h4>
+                                </div>
+                            </div>
+                            <button class="manage-btn">
+                                Manage Property
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="2.jpg"
+                                alt="Eliyakanda Student Annex">
+                            <span class="property-status">Active</span>
+                        </div>
+
+                        <div class="property-content">
+                            <span class="kicker">STUDENT ANNEX</span>
+                            <h3>Eliyakanda Student Annex</h3>
+                            <p>750m to Ruhuna University</p>
+                            <div class="property-info">
+                                <div>
+                                    <span>Monthly Rent</span>
+                                    <h4>Rs. 7,000</h4>
+                                </div>
+
+                                <div>
+                                    <span>Available Beds</span>
+                                    <h4>4 Beds</h4>
+                                </div>
+                            </div>
+
+                            <button class="manage-btn">
+                                Manage Property
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img src="3.jpg"
+                                alt="Meddawatta Student Annex">
+
+                            <span class="property-status">Active</span>
+                        </div>
+
+                        <div class="property-content">
+                            <span class="kicker">STUDENT ANNEX</span>
+                            <h3>Meddawatta Student Annex</h3>
+                            <p>750m to Ruhuna University</p>
+                            <div class="property-info">
+                                <div>
+                                    <span>Monthly Rent</span>
+                                    <h4>Rs. 7,000</h4>
+                                </div>
+
+                                <div>
+                                    <span>Available Beds</span>
+                                    <h4>2 Beds</h4>
+                                </div>
+                            </div>
+
+                            <button class="manage-btn">
+                                Manage Property
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="add-section space" id="add-property">
+            <div class="container">
+                <div class="heading">
+                    <span class="kicker">GROW YOUR BUSINESS</span>
+                    <h2>Add a New Boarding Place</h2>
+                    <p>
+                        Provide your accommodation details to create
+                        a new property listing.
+                    </p>
+                </div>
+                <div class="tab-content">
+                    <form id="propertyForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="propertyName">Boarding Name</label>
+                                <input type="text" id="propertyName"
+                                    placeholder="Enter boarding name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="propertyType">Property Type</label>
+                                <select id="propertyType" required>
+                                    <option value="">Select property type</option>
+                                    <option>Student Annex</option>
+                                    <option>Hostel</option>
+                                    <option>Private Room</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="propertyPrice">Monthly Rent (Rs.)</label>
+                                <input type="number" id="propertyPrice"
+                                    placeholder="Enter monthly rent" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="propertyBeds">Available Beds</label>
+                                <input type="number" id="propertyBeds"
+                                    placeholder="Enter available beds" required>
+                            </div>
+
+                            <div class="form-group full">
+                                <label for="propertyLocation">Location</label>
+                                <input type="text" id="propertyLocation"
+                                    placeholder="Enter property location" required>
+                            </div>
+
+                            <div class="form-group full">
+                                <label for="propertyDescription">Description</label>
+                                <textarea id="propertyDescription"
+                                    placeholder="Describe your boarding place..."
+                                    required></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn" onclick="sub()">
+                            Add Property →
+                        </button>
+
+                        <p id="propertyMessage"></p>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+</main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <h2>UniStay.Ruh</h2>
+                <p>
+                    Helping University of Ruhuna students find safe,
+                    affordable and verified boarding places.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="#">Find Boarding</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div>
+                <h3>Portals</h3>
+                <a href="student.html">Student Portal</a>
+                <a href="owner.html">Owner Dashboard</a>
+                <a href="#">Sign in / Register</a>
+            </div>
+
+            <div>
+                <h3>Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Help Centre</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UniStay.Ruh | Student Accommodation Portal</p>
+        </div>
+
+    </footer>
+
+    <script>
+
+        function approve(button) {
+            let row = button.parentElement.parentElement;
+            let status = row.querySelector(".status");
+            status.textContent = "Approved";
+            status.className = "status approved";
+            row.querySelectorAll("button").forEach(btn => {
+                btn.remove();
+            });
+            updatePending();
+        }
+
+        function decline(button) {
+            let row = button.parentElement.parentElement;
+            let status = row.querySelector(".status");
+            status.textContent = "Declined";
+            status.className = "status declined";
+            row.querySelectorAll("button").forEach(btn => {
+                btn.remove();
+            });
+            updatePending();
+
+        }
+
+        function sub(){
+            event.preventDefault();
+            alert("Property details submitted successfully!");
+        }
+    </script>
+
+</body>
+
+</html>
