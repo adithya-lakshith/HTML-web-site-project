@@ -1,0 +1,1 @@
+#submit-button.uni-loading::before {content:"";display:inline-block;width:14px;height:14px;border:2px solid #ffffff66;border-top-color:white;border-radius:50%;margin-right:8px;vertical-align:middle;animation:uni-spin .7s linear infinite;} @keyframes uni-spin {to {transform:rotate(360deg);}}

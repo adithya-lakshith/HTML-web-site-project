@@ -1,0 +1,195 @@
+body {
+            background: linear-gradient(to right, #FBF5F6, #E6AAB3);
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            
+            }
+        
+            #content {
+                text-align: left;
+                margin-top: 100px;
+                background-color: #686565;
+            }
+            #topic {
+                text-align: right;
+                margin-top: 50px;
+                background: linear-gradient(to bottom, #FBF5F6, #E6AAB3);
+            }
+            #form {
+                text-align: left;
+                margin: 50px;
+                background-color: #E6AAB3;
+                width: 300px;
+                height: 450px;
+            }
+
+            #bottom {
+                justify-content: flex-end;
+                background: lightblue;
+            }
+
+            #itembox{
+                justify-content: right;
+            }
+
+            /* header */
+
+            :root {
+            --primary: #650D1B;
+            --primary-hover: #8B2635;
+            --bg-color: #FBF5F6;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --border-color: #EAD9DC;
+            --yellow: #8B2635;
+            }
+
+            * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            }
+            a {
+            text-decoration: none;
+            color: inherit;
+            }
+
+            ul {
+            list-style: none;
+            }
+
+            .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            }
+
+
+            header {
+            background-color: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 0;
+            }
+
+            header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            }
+
+            .nav-brand a {
+            font-size: 22px;
+            font-weight: bold;
+            color: #111;
+            }
+
+            .nav-brand span {
+            color: var(--yellow);
+            }
+
+            nav {
+            display: flex;
+            gap: 20px;
+            }
+
+            nav a {
+            font-size: 15px;
+            color: var(--text-muted);
+            font-weight: 500;
+            }
+
+            nav a:hover,
+            nav a.active {
+            color: var(--primary);
+            font-weight: bold;
+            }
+            .myaccountButton{
+              align-items: center;
+              text-align: center;
+              display: inline-flex;
+              width: 110px;
+              height: 50px;
+              border-radius: 20px;
+              font-size: 16px;
+              font-weight: 790;
+              color: #333333;
+              padding: 4px;
+              box-shadow: #222222;
+              border-color: #FBF5F6;
+              background-color: #E6AAB3;
+            }
+            footer {
+            background-color: #222222;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 13px;
+            margin-top: auto;
+            }
+
+            /* Find Boarding page layout */
+            main { width: 100%; flex: 1; }
+            #topic { padding: 42px 5%; margin-top: 0; color: #222; }
+            #topic h1 { font-size: 32px; margin-bottom: 10px; }
+            #topic p { max-width: 760px; margin: 0 auto; color: #555; }
+            .find-layout { width: 90%; max-width: 1200px; margin: 10px auto 55px; display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: start; }
+            .filter-panel { background: #fff; border: 1px solid #EAD9DC; border-radius: 12px; padding: 22px; box-shadow: 0 4px 16px rgba(0,0,0,.05); }
+            .filter-heading, .range-heading { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+            .filter-heading { margin-bottom: 22px; }
+            .filter-heading h2, .results-heading h2 { font-size: 20px; color:#222; }
+            .reset-button { border:0; background:transparent; color:#650D1B; cursor:pointer; font-weight:600; }
+            #filterForm { margin:0 !important; display:flex; flex-direction:column; gap:10px; width:100%; }
+            #filterForm > label, #filterForm legend { font-size:14px; font-weight:600; color:#333; }
+            #filterForm input[type="search"], #filterForm select { width:100%; padding:10px 11px; border:1px solid #EAD9DC; border-radius:7px; background:#fff; font-size:14px; }
+            #filterForm fieldset { border:0; margin:8px 0; display:grid; gap:8px; }
+            #filterForm legend { margin-bottom:8px; }
+            .choice { font-size:14px; color:#555; display:flex; align-items:center; gap:8px; }
+            #filterForm input[type="range"] { width:100%; accent-color:#650D1B; margin:4px 0 12px; }
+            .range-heading strong { color:#650D1B; font-size:13px; white-space:nowrap; }
+            .search-button { margin-top:12px; background:#650D1B; color:#fff; border:0; padding:11px; border-radius:7px; font-weight:600; cursor:pointer; }
+            .search-button:hover { background:#8B2635; }
+            .results-heading { display:flex; justify-content:space-between; align-items:flex-end; gap:15px; margin-bottom:20px; }
+            .results-heading p { color:#6b7280; font-size:14px; margin-top:4px; }
+            #resultCount { color:#666; font-size:13px; white-space:nowrap; }
+            .boarding-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; }
+            .boarding-card { background:#fff; border:1px solid #EAD9DC; border-radius:12px; overflow:hidden; box-shadow:0 3px 14px rgba(0,0,0,.05); }
+            .boarding-card:hover {transform: translateY(-4px);box-shadow: var(--shadow-md);}
+            .boarding-card[hidden] { display:none !important; }
+            .boarding-image { width:100%; height:170px; object-fit:cover; display:block; }
+            .boarding-card-content { padding:16px; }
+            .card-label-row { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:9px; }
+            .type-label, .gender-label { font-size:11px; font-weight:700; padding:4px 8px; border-radius:20px; background:#FBF5F6; color:#8B2635; }
+            .gender-label.male { background:#e0f2fe; color:#0369a1; }
+            .gender-label.female { background:#fce7f3; color:#be185d; }
+            .boarding-card h3 { font-size:16px; line-height:1.35; margin-bottom:6px; color:#222; }
+            .distance-text { font-size:13px; color:#6b7280; }
+            .amenities { font-size:12px; color:#6b7280; margin-top:10px; min-height:36px; }
+            .card-bottom { display:flex; justify-content:space-between; align-items:center; gap:8px; border-top:1px solid #eee; padding-top:12px; margin-top:12px; }
+            .card-bottom strong { color:#111827; font-size:16px; }
+            .card-bottom small { font-size:11px; color:#6b7280; font-weight:400; }
+            .card-bottom span { font-size:11px; color:#6b7280; }
+            .no-results { background:#fff; border:1px dashed #cbd5e1; border-radius:10px; padding:25px; text-align:center; color:#666; }
+            footer { background:#222; color:#fff; padding:20px 0; margin-top:auto; font-size:13px; }
+            footer .container { width:90%; max-width:1100px; margin:0 auto; }
+            @media (max-width: 850px) {
+              .find-layout { grid-template-columns:1fr; }
+              .boarding-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
+            }
+            @media (max-width: 560px) {
+              header .container { flex-direction:column; gap:12px; }
+              nav { flex-wrap:wrap; justify-content:center; gap:10px 15px; }
+              .boarding-grid { grid-template-columns:1fr; }
+              .results-heading { align-items:flex-start; flex-direction:column; }
+            }
+.uni-footer-line { color: #FBF5F6; }
+.uni-header .nav-brand span { color: #8B2635; }
+
+.find-centered { text-align: center; }
+.boarding-card[data-name="sarasavi uyana student annex"] { cursor: pointer; }
+#filterForm input[type="radio"] { accent-color: #650D1B; }

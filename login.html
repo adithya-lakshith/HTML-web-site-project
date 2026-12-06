@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login | UniStay.Ruh</title>
+    <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/shared.css">
+<link rel="stylesheet" href="css/login-loading.css">
+</head>
+  <body>
+    <header class="uni-header">
+          <div class="uni-container">
+            <div class="nav-brand">
+            <a href="index.html">UniStay<span>.Ruh</span></a>
+            </div>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="find-boarding.html">Find Boarding</a>
+              <a href="student-portal.html">Student Portal</a>
+              <a href="owner-dashboard.html">Owner Dashboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+            <button class="myaccountButton" data-uni-event="1">My Account</button>
+          </div>
+        </header>
+
+    <main class="page-background">
+      <section class="login-card" aria-labelledby="welcome-title">
+        <div class="card-brand">
+          <span>Uni</span><span>Stay.<b>Ruh</b></span>
+        </div>
+        <h1 id="welcome-title">Welcome Back</h1>
+        <p class="subtitle">Access your bookings, favorites, or owner listings</p>
+
+        <form id="login-form" novalidate>
+          <label for="account-type">Account Type</label>
+          <select id="account-type" name="accountType">
+            <option value="student">University Student</option>
+            <option value="owner">Boarding Owner</option>
+          </select>
+
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email address" autocomplete="username" required>
+
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+            <button class="password-toggle" id="toggle-password" type="button" aria-label="Show password">Show</button>
+          </div>
+
+          <div class="form-extra" id="forgot-row">
+            <a href="#" id="forgot-link">Forgot password?</a>
+          </div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <button class="submit-button" type="submit" id="submit-button">Sign In</button>
+          <br><br><a class="reglink" href="register.html">Don't have account?</a>
+        </form>
+
+        <div class="divider"><span></span></div>
+        <div class="demo-buttons">
+          <button type="button" class="demo-button" id="demo-student">Demo Student</button>
+          <button type="button" class="demo-button" id="demo-owner">Demo Owner</button>
+        </div>
+      </section>
+    </main>
+    
+  <footer class="uni-footer">
+    <div class="uni-container">
+      <div class="footer-grid">
+        
+      </div>
+      <div class="uni-footer-line">
+        <span>© 2026 UniStay.Ruh — University of Ruhuna Student Housing</span>
+        <span>Matara, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+<script src="js/shared.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

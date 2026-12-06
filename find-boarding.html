@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>Find Boarding</title>
+        <link rel="stylesheet" href="css/find-boarding.css">
+        <link rel="stylesheet" href="css/shared.css">
+    </head>
+    <body>
+        <header class="uni-header">
+          <div class="uni-container">
+            <div class="nav-brand">
+            <a href="index.html">UniStay<span>.Ruh</span></a>
+            </div>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="find-boarding.html" class="active">Find Boarding</a>
+              <a href="student-portal.html">Student Portal</a>
+              <a href="owner-dashboard.html">Owner Dashboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+            <button class="myaccountButton" id="findAccount">My Account</button>
+          </div>
+        </header>
+        <main>
+            <section id ="topic">
+                <h1 class="find-centered">Find Your Boarding Place</h1>
+                <p class="find-centered">Find your boarding place with ease and comfort. We provide a platform to connect students with available boarding options.</p>
+            </section>
+
+
+
+        <section class="find-layout">
+          <div class="filter-panel">
+            <div class="filter-heading">
+              <h2>Filters</h2>
+              <button type="button" id="resetFilters" class="reset-button">Reset</button>
+            </div>
+            <form id="filterForm">
+              <label for="searchInput">Search location or name</label>
+              <input id="searchInput" type="search" placeholder="e.g. Wellamadama">
+
+              <fieldset>
+                <h4>Gender preference</h4>
+                <label class="choice"><input type="radio" name="gender" value="all" checked> Any</label>
+                <label class="choice"><input type="radio" name="gender" value="male"> Male</label>
+                <label class="choice"><input type="radio" name="gender" value="female"> Female</label>
+              </fieldset>
+
+              <div class="range-heading">
+                <label for="priceRange">Maximum price</label>
+                <strong id="priceValue">Rs. 20,000</strong>
+              </div>
+              <input id="priceRange" type="range" min="5000" max="20000" step="500" value="20000">
+
+              <label for="distanceSelect">Maximum distance to university</label>
+              <select id="distanceSelect">
+                <option value="2000">Any distance (up to 2km)</option>
+                <option value="500">500m</option>
+                <option value="1000">1km</option>
+                <option value="1500">1.5km</option>
+                <option value="2000">2km</option>
+              </select>
+
+              <button type="submit" class="search-button">Apply Filters</button>
+            </form>
+          </div>
+
+          <section class="results-section">
+            <div class="results-heading">
+              <div>
+                <h2>Available Boarding Places</h2>
+                <p>Browse student accommodation near the University of Ruhuna.</p>
+              </div>
+              <span id="resultCount" aria-live="polite">6 places found</span>
+            </div>
+            <div class="boarding-grid" id="boardingGrid">
+              
+        <section class="boarding-card" data-name="sarasavi uyana student annex" tabindex="0" role="link" aria-label="View Sarasavi Uyana Student Annex details"
+                 data-type="student annex" data-gender="female"
+                 data-price="6000" data-distance="350">
+          <img class="boarding-image" src="resources/boarding-1.jpeg" alt="Sarasavi Uyana Student Annex" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Student Annex</span>
+              <span class="gender-label female">Female</span>
+            </div>
+            <h3>Sarasavi Uyana Student Annex</h3>
+            <p class="distance-text">350m to Ruhuna University</p>
+            <p class="amenities">High-Speed Wi-Fi · Study Desks · CCTV · Attached Bathroom</p>
+            <div class="card-bottom">
+              <strong>Rs. 6,000<small> / month</small></strong>
+              <span>350m away</span>
+            </div>
+          </div>
+        </section>
+        <section class="boarding-card" data-name="eliyakanda student annex"
+                 data-type="student annex" data-gender="male"
+                 data-price="7000" data-distance="750">
+          <img class="boarding-image" src="resources/boarding-2.jpeg" alt="Eliyakanda Student Annex" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Student Annex</span>
+              <span class="gender-label male">Male</span>
+            </div>
+            <h3>Eliyakanda Student Annex</h3>
+            <p class="distance-text">750m to Ruhuna University</p>
+            <p class="amenities">Fiber Wi-Fi · Bike Parking · Study Lamps · Water Included</p>
+            <div class="card-bottom">
+              <strong>Rs. 7,000<small> / month</small></strong>
+              <span>750m away</span>
+            </div>
+          </div>
+        </section>
+        <section class="boarding-card" data-name="meddawatta student annex"
+                 data-type="student annex" data-gender="female"
+                 data-price="7000" data-distance="750">
+          <img class="boarding-image" src="resources/boarding-3.jpeg" alt="Meddawatta Student Annex" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Student Annex</span>
+              <span class="gender-label female">Female</span>
+            </div>
+            <h3>Meddawatta Student Annex</h3>
+            <p class="distance-text">750m to Ruhuna University</p>
+            <p class="amenities">Single Bed · Study Table · Laundry Area · Gated Compound</p>
+            <div class="card-bottom">
+              <strong>Rs. 7,000<small> / month</small></strong>
+              <span>750m away</span>
+            </div>
+          </div>
+        </section>
+        <section class="boarding-card" data-name="welewatta student hostel"
+                 data-type="student hostel" data-gender="male"
+                 data-price="7000" data-distance="1000">
+          <img class="boarding-image" src="resources/boarding-4.jpeg" alt="Welewatta Student Hostel" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Student Hostel</span>
+              <span class="gender-label male">Male</span>
+            </div>
+            <h3>Welewatta Student Hostel</h3>
+            <p class="distance-text">1km to Ruhuna University</p>
+            <p class="amenities">Common Lounge · Optional Meal Plan · Wi-Fi · CCTV</p>
+            <div class="card-bottom">
+              <strong>Rs. 7,000<small> / month</small></strong>
+              <span>1km away</span>
+            </div>
+          </div>
+        </section>
+        <section class="boarding-card" data-name="wellamadama private studio"
+                 data-type="private room" data-gender="female"
+                 data-price="12500" data-distance="250">
+          <img class="boarding-image" src="resources/boarding-5.jpg" alt="Wellamadama Private Studio" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Private Room</span>
+              <span class="gender-label female">Female</span>
+            </div>
+            <h3>Wellamadama Private Studio</h3>
+            <p class="distance-text">250m to Ruhuna University</p>
+            <p class="amenities">Private Entrance · Attached Bath · Wi-Fi · Mini Kitchenette</p>
+            <div class="card-bottom">
+              <strong>Rs. 12,500<small> / month</small></strong>
+              <span>250m away</span>
+            </div>
+          </div>
+        </section>
+        <section class="boarding-card" data-name="matara town scholar residence"
+                 data-type="student hostel" data-gender="male"
+                 data-price="8500" data-distance="1400">
+          <img class="boarding-image" src="resources/boarding-6.jpg" alt="Matara Town Scholar Residence" loading="lazy">
+          <div class="boarding-card-content">
+            <div class="card-label-row">
+              <span class="type-label">Student Hostel</span>
+              <span class="gender-label male">Male</span>
+            </div>
+            <h3>Matara Town Scholar Residence</h3>
+            <p class="distance-text">1.4km to Ruhuna University</p>
+            <p class="amenities">Bus Route Access · Fiber Wi-Fi · Study Hall · Backup Power</p>
+            <div class="card-bottom">
+              <strong>Rs. 8,500<small> / month</small></strong>
+              <span>1.4km away</span>
+            </div>
+          </div>
+        </section>
+            </div>
+            <p id="noResults" class="no-results" hidden>No boarding places match your filters. Try changing your search.</p>
+          </section>
+        </section>
+
+        </main>
+
+        <footer class="uni-footer">
+    <div class="uni-container">
+      <div class="footer-grid">
+        
+      </div>
+      <div class="uni-footer-line">
+        <span>© 2026 UniStay.Ruh — University of Ruhuna Student Housing</span>
+        <span>Matara, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+
+        <script src="js/shared.js"></script>
+        <script>
+
+          
+          const filterForm = document.getElementById("filterForm");
+          const searchInput = document.getElementById("searchInput");
+          const priceRange = document.getElementById("priceRange");
+          const priceValue = document.getElementById("priceValue");
+          const distanceSelect = document.getElementById("distanceSelect");
+          const boardingCards = Array.from(document.querySelectorAll(".boarding-card"));
+          const resultCount = document.getElementById("resultCount");
+          const noResults = document.getElementById("noResults");
+
+          function applyFilters() {
+            const searchText = searchInput.value.trim().toLowerCase();
+            const selectedGender = document.querySelector('input[name="gender"]:checked').value;
+            const maxPrice = Number(priceRange.value);
+            const maxDistance = Number(distanceSelect.value);
+            let visibleCount = 0;
+
+            boardingCards.forEach(card => {
+              const matchesSearch = card.dataset.name.includes(searchText) ||
+                                    card.dataset.type.includes(searchText);
+              const matchesGender = selectedGender === "all" || card.dataset.gender === selectedGender;
+              const matchesPrice = Number(card.dataset.price) <= maxPrice;
+              const matchesDistance = Number(card.dataset.distance) <= maxDistance;
+              const showCard = matchesSearch && matchesGender && matchesPrice && matchesDistance;
+
+              card.hidden = !showCard;
+              if (showCard) visibleCount++;
+            });
+
+            resultCount.textContent = visibleCount + (visibleCount === 1 ? " place found" : " places found");
+            noResults.hidden = visibleCount !== 0;
+          }
+
+          priceRange.addEventListener("input", () => {
+            priceValue.textContent = "Rs. " + Number(priceRange.value).toLocaleString("en-LK");
+            applyFilters();
+          });
+
+          filterForm.addEventListener("input", applyFilters);
+          filterForm.addEventListener("change", applyFilters);
+          filterForm.addEventListener("submit", event => {
+            event.preventDefault();
+            applyFilters();
+          });
+
+          document.getElementById("resetFilters").addEventListener("click", () => {
+            filterForm.reset();
+            priceRange.value = 20000;
+            priceValue.textContent = "Rs. 20,000";
+            applyFilters();
+          });
+
+          applyFilters();
+        
+ document.getElementById("findAccount").addEventListener("click", openLogin);
+ const sarasavi = document.querySelector('[data-name="sarasavi uyana student annex"]');
+ sarasavi.addEventListener("click", () => location.href = "details.html");
+ sarasavi.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); location.href = "details.html"; } });
+
+        </script>
+
+    </body>
+    
+</html>

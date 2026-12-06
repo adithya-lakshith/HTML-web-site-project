@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout | UniStay.Ruh</title>
+  <link rel="stylesheet" href="css/checkout.css">
+<link rel="stylesheet" href="css/shared.css">
+</head>
+<body>
+  <header class="uni-header">
+          <div class="uni-container">
+            <div class="nav-brand">
+            <a href="index.html">UniStay<span>.Ruh</span></a>
+            </div>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="find-boarding.html">Find Boarding</a>
+              <a href="student-portal.html">Student Portal</a>
+              <a href="owner-dashboard.html">Owner Dashboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+            <button class="myaccountButton" data-uni-event="1">My Account</button>
+          </div>
+        </header>
+
+  <section class="page-banner">
+    <div class="banner-inner">
+      <h1>Secure Checkout</h1>
+      <p>Pay your first month’s rent and refundable key money securely via UniStay.Ruh.</p>
+    </div>
+  </section>
+
+  <main class="checkout-layout">
+    <section class="payment-card">
+      <h2>Select Payment Method</h2>
+
+     <div class="payment-options">
+  <label class="payment-option">
+    <input type="radio" name="payment" value="card" checked>
+    <span>Visa</span>
+  </label>
+
+  <label class="payment-option">
+    <input type="radio" name="payment" value="lankaqr">
+    <span>Master</span>
+  </label>
+
+  <label class="payment-option">
+    <input type="radio" name="payment" value="bank">
+    <span>Amex</span>
+  </label>
+</div>
+
+      <form id="paymentForm" novalidate>
+        <div id="cardFields">
+          <label for="cardName">Cardholder Name</label>
+          <input id="cardName" type="text" placeholder="Enter cardholder name" autocomplete="cc-name">
+
+          <label for="cardNumber">Card Number</label>
+          <input id="cardNumber" type="text" inputmode="numeric" maxlength="19"
+                 placeholder="1234 5678 9012 3456" autocomplete="cc-number">
+
+          <div class="field-row">
+            <div>
+              <label for="expiry">Expiry Date</label>
+              <input id="expiry" type="text" placeholder="MM/YY" maxlength="5" autocomplete="cc-exp">
+            </div>
+            <div>
+              <label for="cvv">CVV</label>
+              <input id="cvv" type="password" inputmode="numeric" placeholder="•••" maxlength="4" autocomplete="cc-csc">
+            </div>
+          </div>
+        </div>
+
+        <div id="otherFields" class="other-fields" hidden>
+          <p id="methodInfo"></p>
+          <label for="reference">Payment Reference (optional)</label>
+          <input id="reference" type="text" placeholder="Enter transaction/reference number">
+        </div>
+
+        <button class="pay-button" type="submit">Pay Rs. 14,000 &amp; Confirm Booking</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+        <p class="demo-note">Demo checkout only — no real payment will be processed.</p>
+      </form>
+    </section>
+
+    <aside class="summary-card">
+      <h2>Order Summary</h2>
+      <div class="summary-row"><span>Boarding</span><strong>Sarasavi Uyana Student Annex</strong></div>
+      <div class="summary-row"><span>Student</span><strong>Kavindu Perera</strong></div>
+      <div class="summary-row"><span>Move-in Date</span><strong>2026-12-15</strong></div>
+      <div class="summary-row"><span>First Month + Deposit</span><strong>Rs. 14,000</strong></div>
+      <div class="total-row"><strong>Total Payable</strong><strong>Rs. 14,000</strong></div>
+    </aside>
+  </main>
+
+  
+<footer class="uni-footer">
+    <div class="uni-container">
+      <div class="footer-grid">
+        
+      </div>
+      <div class="uni-footer-line">
+        <span>© 2026 UniStay.Ruh — University of Ruhuna Student Housing</span>
+        <span>Matara, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+<script src="js/shared.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

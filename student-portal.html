@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniStay.Ruh | Student Portal</title>
+
+    <link rel="stylesheet" href="css/student.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    
+
+
+<link rel="stylesheet" href="css/shared.css">
+</head>
+
+<body>
+
+    <header class="uni-header">
+          <div class="uni-container">
+            <div class="nav-brand">
+            <a href="index.html">UniStay<span>.Ruh</span></a>
+            </div>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="find-boarding.html">Find Boarding</a>
+              <a href="student-portal.html" class="active">Student Portal</a>
+              <a href="owner-dashboard.html">Owner Dashboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+            <button class="myaccountButton" data-uni-event="1">My Account</button>
+          </div>
+        </header>
+
+      <main>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+        <div class="container hero-layout">
+
+            <div class="hero-content">
+                <h3>Welcome to our <span>Student Dashboard</span></h3>
+
+                <p>
+                    Manage your boarding reservations, payment history,
+                    saved accommodation places and maintenance requests
+                    in one convenient place.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+        <!-- Boarding Details -->
+
+        <section class="details-section">
+
+            <div class="container">
+
+                <div class="heading">
+                    <h2>Your Boarding Details</h2>
+                    <p>Quick overview of your current accommodation information.</p>
+                </div>
+
+                <div class="details-grid">
+
+                    <article class="detail-card">
+                        <div class="detail-icon">⌂</div>
+                        <h4>Active Boarding</h4>
+                        <h3 id="activePlace">Sarasavi Uyana Annex</h3>
+                        <p>Current accommodation</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">Rs.</div>
+                        <h4>Monthly Payment</h4>
+                        <h3>Rs. 7,000</h3>
+                        <p>Monthly boarding rent</p>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-icon">✓</div>
+                        <h4>Student Verification</h4>
+                        <h3 class="green-text">Verified</h3>
+                        <p>Account verification status</p>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Student Management -->
+
+        <section class="manage-section">
+
+            <div class="container">
+
+                <div class="heading">
+                    <h2>Your Student Services</h2>
+                    <p>Access your accommodation services and manage your details easily.</p>
+                </div>
+
+
+                <!-- Tabs -->
+
+                <div class="tabs">
+
+                    <button class="tab active" data-tab="booking" data-uni-event="2">
+                        My Bookings
+                    </button>
+
+                    <button class="tab" data-tab="pay" data-uni-event="3">
+                        Payment History
+                    </button>
+
+                    <button class="tab" data-tab="maintenance" data-uni-event="4">
+                        Maintenance Requests
+                    </button>
+
+                </div>
+
+
+                <!-- Booking Content -->
+
+                <div class="tab-content" id="booking">
+                    <h2>Your Boarding Reservations</h2>
+                    <p class="description">
+                        View the details and current status of your boarding reservations.
+                    </p>
+                    <div class="table-box">
+                        <table>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Boarding Place</th>
+                                <th>Month</th>
+                                <th>Rent Price</th>
+                                <th>Status</th>
+                            </tr>
+                            <tr>
+                                <td>USR-2026-841</td>
+                                <td>Sarasavi Uyana Student Annex</td>
+                                <td>2026-10-01</td>
+                                <td>Rs. 7,000/mo</td>
+                                <td><span class="status approved">Approved</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Payment Content -->
+                <div class="tab-content" id="pay">
+                    <h2>Rent & Deposit Receipts</h2>
+                    <p class="description">
+                        Check your previous rent payments and deposit receipts.
+                    </p>
+                    <div class="table-box">
+                        <table>
+                            <tr>
+                                <th>Receipt</th>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+
+                            <tr>
+                                <td>REC-9021</td>
+                                <td>2026-11-01</td>
+                                <td>November Monthly Rent</td>
+                                <td>Rs. 7,000</td>
+                                <td><span class="status paid">Paid</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>REC-8812</td>
+                                <td>2026-10-01</td>
+                                <td>October Rent + Deposit</td>
+                                <td>Rs. 7,000</td>
+                                <td><span class="status paid">Paid</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+
+                <!-- Maintenance Content -->
+
+                <div class="tab-content" id="maintenance">
+                    <span class="kicker">STUDENT SUPPORT</span>
+                    <h2>Submit Maintenance Request</h2>
+                    <p class="description">
+                        Report any accommodation problems to the boarding owner.
+                    </p>
+
+                    <form id="maintenanceForm">
+                        <label for="issue_type">Issue Type</label>
+                        <select id="issue_type" required>
+                            <option value="">Select an issue</option>
+                            <option>Plumbing / Water</option>
+                            <option>Wi-Fi Connectivity</option>
+                            <option>Electrical</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label for="issueDetails">Details</label>
+                        <textarea id="issueDetails" placeholder="Describe the issue..." required></textarea>
+                        <button type="submit" class="submit-btn">
+                            Submit Request →
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    
+
+<footer class="uni-footer">
+    <div class="uni-container">
+      <div class="footer-grid">
+        
+      </div>
+      <div class="uni-footer-line">
+        <span>© 2026 UniStay.Ruh — University of Ruhuna Student Housing</span>
+        <span>Matara, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+<script src="js/shared.js"></script>
+<script src="js/student-portal.js"></script>
+</body>
+</html>

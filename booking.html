@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Room | UniStay.Ruh</title>
+  <link rel="stylesheet" href="css/booking.css">
+<link rel="stylesheet" href="css/shared.css">
+</head>
+<body>
+  <header class="uni-header">
+          <div class="uni-container">
+            <div class="nav-brand">
+            <a href="index.html">UniStay<span>.Ruh</span></a>
+            </div>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="find-boarding.html">Find Boarding</a>
+              <a href="student-portal.html">Student Portal</a>
+              <a href="owner-dashboard.html">Owner Dashboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+            <button class="myaccountButton" data-uni-event="1">My Account</button>
+          </div>
+        </header>
+  <section class="banner"><div class="container"><h1>Reserve Your Room</h1><p>Enter your student details and stay preferences.</p></div></section>
+  <main class="container columns">
+
+    <form class="panel" id="bookingForm">
+      <!-- <span class="step">STEP 1 OF 2 · STUDENT & STAY DETAILS</span> -->
+      <h2>Student Information</h2>
+      <div class="form-grid">
+        <label>Full Name<input id="fullName" type="text" placeholder="Enter your full name" required></label>
+        <label>Ruhuna Student ID<input id="studentId" type="text" placeholder="e.g. SC/2023/12345" required></label>
+        <label>Faculty<select id="faculty" required><option value="">Select faculty</option><option>Faculty of Science</option><option>Faculty of Humanities & Social Sciences</option><option>Faculty of Management & Finance</option><option>Faculty of Fisheries & Marine Sciences</option><option>Faculty of Technology</option></select></label>
+        <label>Mobile Number<input id="phone" type="tel" placeholder="07X XXX XXXX" pattern="0[0-9]{9}" required></label>
+      </div>
+      <h2 class="subheading">Stay Preferences</h2>
+      <div class="form-grid">
+        <label>Move-in Date<input id="moveIn" type="date" required></label>
+        <label>Lease Duration<select id="duration"><option value="3">3 Months</option><option value="6" selected>6 Months</option><option value="12">12 Months</option></select></label>
+        <label class="full">Room Option<select id="roomOption"><option value="0">Standard Room</option><option value="3000">Single Study Room (+Rs. 3,000/month)</option></select></label>
+      </div>
+      <button class="primary" type="submit">Continue to Payment →</button>
+    </form>
+    <aside class="panel summary">
+      <h2>Booking Summary</h2>
+      <h3 id="placeName">Sarasavi Uyana Student Annex</h3>
+      <p class="muted" id="placeLocation">350m to Ruhuna University</p>
+      <div class="line"><span>Monthly rent</span><strong id="monthly">Rs. 7,000</strong></div>
+      <div class="line"><span>Refundable key money</span><strong id="deposit">Rs. 7,000</strong></div>
+      <div class="line"><span>Booking fee</span><strong class="green">Free</strong></div>
+      <div class="total"><span>Due today</span><strong id="total">Rs. 14,000</strong></div>
+      <p class="hint">Due today includes the first month's rent and one month refundable key money.</p>
+    </aside>
+  </main>
+  
+<footer class="uni-footer">
+    <div class="uni-container">
+      <div class="footer-grid">
+        
+      </div>
+      <div class="uni-footer-line">
+        <span>© 2026 UniStay.Ruh — University of Ruhuna Student Housing</span>
+        <span>Matara, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+<script src="js/shared.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
