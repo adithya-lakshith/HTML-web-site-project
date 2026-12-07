@@ -24,14 +24,11 @@
         }
 
         function sub(){
-            event.preventDefault();
+            preventDefault();
             alert("Property details submitted successfully!");
         }
 
     
-/*document.querySelector('[data-uni-event="1"]').addEventListener("click", function(event) { openLogin(); });
-document.querySelector('[data-uni-event="2"]').addEventListener("click", function(event) { approve(this); });
-document.querySelector('[data-uni-event="3"]').addEventListener("click", function(event) { decline(this); });
-document.querySelector('[data-uni-event="4"]').addEventListener("click", function(event) { approve(this); });
-document.querySelector('[data-uni-event="5"]').addEventListener("click", function(event) { decline(this); });
-document.querySelector('[data-uni-event="6"]').addEventListener("click", function(event) { sub(); });
+        function openLogin() {
+            window.location.href = "login.html"
+        }
